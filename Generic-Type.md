@@ -1,4 +1,2 @@
-* The instantiation of a generic type with actual type arguments is called a parameterized type . 
-* Example (of a parameterized type): 
-
-* Collection<String> coll = new LinkedList<String>();
+* The instantiation of a generic type with actual type arguments is called a parameterized type . Example (of a parameterized type): Collection<String> coll = new LinkedList<String>();
+* A generic type is a reference type that has one or more type parameters. These type parameters are later replaced by type arguments when the generic type is instantiated (or declared ). 
